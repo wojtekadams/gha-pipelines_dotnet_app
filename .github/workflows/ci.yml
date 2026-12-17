@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   dotnet:
-    uses: wojtekadams/gha-pipelines_library/.github/workflows/dotnet-msbuild.yml@v1
+    uses: wojtekadams/gha-pipelines_library/.github/workflows/dotnet-msbuild.yml@main
     with:
       solution: HelloWorld.sln
       # Enable once a self-hosted Windows runner can reach SonarQube
